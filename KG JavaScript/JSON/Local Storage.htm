@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LOCAL STORAGE</title>
+</head>
+<body>
+    <script>
+        localStorage.setItem('Name' , 'kaleem Raza');
+        localStorage.setItem('price' , 799);
+        console.log(localStorage.getItem('Name' ));
+        console.log(localStorage.getItem('price'));
+
+
+
+            let product = {
+            name: 'Tshirt',
+            price: 4750,
+            rating: {
+                stars: 4.5 ,
+                noOfReviews: 499,
+            },
+        };
+
+        localStorage.setItem('product' , JSON.stringify(product));
+        console.log(localStorage.getItem('product'));
+        let product2 = JSON.parse(localStorage.getItem('product'));
+        console.log(product2);
+
+
+        localStorage.removeItem('price');
+        localStorage.removeItem('Name');
+        localStorage.clear();
+
+    </script>
+</body>
+</html>

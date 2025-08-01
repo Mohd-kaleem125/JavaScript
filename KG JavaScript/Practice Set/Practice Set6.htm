@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Practice set 6</title>
+</head>
+<body>
+    <script>
+
+        let product = {
+            name: 'jeans' ,
+            size: 'M',
+            price: 1857,
+            fit: 'Slim Fit',
+            'delivery-time': 'Same day delivery',
+        };
+        console.log(product);
+
+      //  let copyProduct = product;
+       // console.log(product);
+       // copyProduct.size = 'L';
+      //  console.log(product);
+       // copyProduct.price = 2550;
+       // console.log(product);
+
+       console.log(product['delivery-time']);
+
+
+       let obj = {
+        Msg: 'Good Job',
+        Status: 'Task completed',
+       };
+       console.log(obj);
+       // De structuring
+       let {Msg , Status} = obj;
+       console.log(Msg);
+       console.log(Status);
+
+
+    </script>
+    
+</body>
+</html>

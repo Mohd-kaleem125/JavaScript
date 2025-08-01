@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Function parameter</title>
+</head>
+<body>
+    <script>
+        function sum(a , b){
+            let sum = a + b;
+            return sum;
+        }
+        console.log(sum(10 , 5));
+        console.log(sum(10 , 20));
+        console.log(sum(20, 70));
+        console.log(sum(1 , -1));
+
+
+
+
+        function greeting(name){
+            console.log(`Good Morning ${name} Bhai`);
+        }
+        greeting('Kaleem');
+
+
+        function greeting(name = 'Farhan'){
+            console.log(`Good Morning ${name} Bhai`);
+        }
+        greeting();
+
+    </script>
+</body>
+</html>

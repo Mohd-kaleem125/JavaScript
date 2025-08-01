@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Accumulator pattern</title>
+</head>
+<body>
+    <script>
+        let num = [1,2,3,4,5,6,7];
+        let sum = 0;
+        for(let i = 0; i < num.length; i++){
+            sum += num[i];
+        }
+        console.log(`Sum of the array is: ${sum}`);
+
+        // For Squares
+
+        //let nums = [1,2,3,4,5,6,7,8,9,10];
+        let squares = [];
+        for(let i=0; i <num.length; i++){
+           // squares[i] = num[i] * num[i];
+           squares.push(num[i] * num[i]);
+        }
+        console.log(`The squares of the number is: ${squares}`)
+    </script>
+</body>
+</html>

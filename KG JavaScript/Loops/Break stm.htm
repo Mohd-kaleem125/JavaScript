@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Break statement</title>
+</head>
+<body>
+    <script>
+        for(let i = 0; i < 51; i++){
+            console.log(i);
+            if(i == 30){
+                break;
+            }
+        }
+
+        let arr = [10,20,30,40,50,70,80,90,50,5];
+        for(let i = 0; i<arr.length; i++){
+            console.log(arr[i]);
+            if(arr[i] == 80){
+                break;
+            }
+            console.log('Still looking');
+        }
+    </script>
+</body>
+</html>

@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Funcion</title>
+</head>
+<body>
+    <script>
+        let age = 21;
+        function printAge(){
+            console.log(`Your age is ${age}`);
+        }
+        printAge();
+
+        age = 75;
+        printAge();
+        age = 80;
+        printAge();
+
+
+
+
+
+      // Return statements
+
+        function generateRandomMove(){
+            let random = Math.random();
+            let randomMove = random * 3;
+            return randomMove;
+        }
+
+        console.log(generateRandomMove());
+        console.log(generateRandomMove());
+        console.log(generateRandomMove());
+
+
+      /*  function determineDriveStatus(){
+            let age = 11;
+            let status;
+            if(age > 18){
+                status = 'you can drive';
+            }else{
+                status = 'Use a Bicycle'
+            }
+            return status;
+        }
+        console.log(determineDriveStatus()); **/
+
+          // 2nd Function
+
+          function determineDriveStatus(){
+            let age = 34;
+            if(age === undefined){
+                return 'Aap Avtaar hai';
+        }
+
+        let status;
+        console.log('Checking drive status');
+        if(age > 18){
+            status = 'You can drive';
+        }else{
+            status = 'Use a Bicycle';
+        }
+        return status;
+    }
+        console.log(determineDriveStatus());
+
+    </script>
+</body>
+</html>

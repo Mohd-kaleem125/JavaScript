@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Object 2</title>
+</head>
+<body>
+    <script>
+        let product = {
+            company: 'Apple',
+            price: 500000,
+            'item-name': 'Air-pods' ,
+            displayPrice: function(){
+               // console.log(`Price of the product is ₹${product.price}`)
+                console.log(`Price of the product is ₹${this.price}`)
+
+            }
+        };
+
+        product.displayPrice();
+
+
+        // Auto Boxing 
+        console.log('This is Kaleem raza Coding'.length);
+        console.log('This is kaleem raza coding'.toUpperCase());
+        console.log('This is Kaleem raza Coding'.replace('Kaleem raza' , 'kaleem Noori'));
+
+    </script>
+</body>
+</html>

@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Array property</title>
+</head>
+<body>
+    <script>
+        let arr = [10,20,30,40,50,80];
+        console.log(Array.isArray(arr));
+        let obj = {ki: 10};
+        console.log(Array.isArray(obj));
+
+        console.log(arr.length);
+          
+        // push 
+
+        let zrr = [1,2,3];
+        console.log(zrr);
+        zrr.push(5);
+        console.log(zrr);
+
+        // Pop 
+        let orr = [10,20,30];
+        console.log(orr);
+        orr.pop();
+        console.log(orr);
+
+
+        console.log('popped ' + zrr.pop());
+        console.log(zrr);
+
+        // Splice
+
+        let arr1 = [2,5,8,9,10];
+        console.log(arr1);
+        arr1.splice(1 , 3);
+        console.log(arr1)
+
+        // ToString
+
+        let arr2 = [10,20,30,40,50];
+        console.log(arr2.toString());
+
+        // Sort
+
+        let arr3 = [ 9,3,5,7,6 ];
+        console.log(arr3);
+        arr3.sort();
+        console.log(arr3);
+
+        // valueOf return same array copy
+
+        console.log(arr3.valueOf());
+        let arr4 = arr3;
+        arr3[0] = 100;
+        console.log(arr3);
+        
+
+        let arr5 = [10,20,30,40,]
+        let [a,b,c,d] = arr5;
+        console.log(a + " " + b + " " + c + " " + d);
+    </script>
+</body>
+</html>

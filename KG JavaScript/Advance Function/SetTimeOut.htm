@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Set time out</title>
+</head>
+<body>
+    <script>
+       /* let alarm = function(){
+       console.log('Subha ho gyi hai, uth jaao..');
+        };
+       setTimeout(alarm , 2000);
+       console.log('Alarm set'); **/
+
+
+       let alarm1 = () => console.log('Raat ho gyi hai so jao.');
+     let timerId = setTimeout(alarm1 , 10000);
+     console.log(`Alarm set with timerId: ${timerId}`);
+     clearTimeout(timerId);
+    </script>
+</body>
+</html>
